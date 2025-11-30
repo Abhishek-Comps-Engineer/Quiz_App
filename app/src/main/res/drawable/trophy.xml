@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Cup Body (brighter, smoother) -->
+    <path
+        android:fillColor="#FFD23C"
+        android:strokeColor="#E2A400"
+        android:strokeWidth="2"
+        android:pathData="M50,40
+            h100
+            c0,60 -20,90 -50,90
+            s-50,-30 -50,-90z" />
+
+    <!-- Highlight left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.25"
+        android:pathData="M65,45
+            c-5,25 -5,50 0,70
+            c5,10 15,15 20,10
+            c-10,-25 -10,-55 0,-85z" />
+
+    <!-- Highlight right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.15"
+        android:pathData="M135,45
+            c5,25 5,50 0,70
+            c-5,10 -15,15 -20,10
+            c10,-25 10,-55 0,-85z" />
+
+    <!-- Star -->
+    <path
+        android:fillColor="#E29A00"
+        android:pathData="M100,55
+            l8,14 16,2 -12,12 3,17
+            -15,-8 -15,8 3,-17 -12,-12
+            16,-2z" />
+
+    <!-- Left handle (smoother curve) -->
+    <path
+        android:fillColor="#FFD23C"
+        android:strokeColor="#E2A400"
+        android:strokeWidth="2"
+        android:pathData="M50,45
+            c-35,0 -40,55 -5,70
+            c-3,-8 -3,-20 0,-30
+            c-18,-15 -5,-40 10,-40z" />
+
+    <!-- Right handle -->
+    <path
+        android:fillColor="#FFD23C"
+        android:strokeColor="#E2A400"
+        android:strokeWidth="2"
+        android:pathData="M150,45
+            c35,0 40,55 5,70
+            c3,-8 3,-20 0,-30
+            c18,-15 5,-40 -10,-40z" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#F6C200"
+        android:strokeColor="#D9A000"
+        android:strokeWidth="2"
+        android:pathData="M90,130
+            h20 v20 h-20z" />
+
+    <!-- Base -->
+    <path
+        android:fillColor="#422A1C"
+        android:pathData="M60,150
+            h80 v25 h-80z" />
+
+    <!-- Gold plate -->
+    <path
+        android:fillColor="#E3B766"
+        android:strokeColor="#C1924F"
+        android:strokeWidth="2"
+        android:pathData="M80,158
+            h40 v12 h-40z" />
+
+</vector>
