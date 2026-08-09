@@ -17,15 +17,6 @@ This app allows users to test their knowledge through multiple-choice questions 
 
 ---
 
-## Screenshots
-
-![Quiz Question](screenshots/quiz_question.png)  
-![Result Screen](screenshots/result_screen.png)
-
-> Replace the paths with your actual screenshots folder in the project.
-
----
-
 ## Technologies Used
 
 - **Kotlin** — Programming language
@@ -49,4 +40,4 @@ This app allows users to test their knowledge through multiple-choice questions 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/QuizApp.git
+git clone https://github.com/abhisheksharma-swe/QuizApp.git
